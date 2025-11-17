@@ -1,11 +1,11 @@
 Things to update:  
   Database file in the DB directory - should be self explanatory  
-  configuration file - see 'gem_elastic.cfg'  
+  configuration files are in config directory - see 'gem_elastic.cfg' 
 
 To run:  
   Analyzer  
   .L replay_gem_elastic.C  
-  replay_gem_elastic("gem_elastic.cfg")  
+  replay_gem_elastic("config/gem_elastic.cfg")  
 
 
 
